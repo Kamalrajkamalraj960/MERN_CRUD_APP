@@ -1,0 +1,157 @@
+/* Page */
+.users-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  padding: 40px;
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+}
+
+.title {
+  text-align: center;
+  font-size: 2.4rem;
+  margin-bottom: 40px;
+  letter-spacing: 1px;
+  animation: fadeDown 0.8s ease;
+
+  color: #dbdbdb;
+  /* slate-800 */
+}
+
+/* Grid */
+.users-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+/* Card */
+.user-card {
+  background: rgba(255, 255, 255, 0.479);
+  backdrop-filter: blur(10px);
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+  transition: all 0.35s ease;
+  animation: fadeUp 0.8s ease forwards;
+}
+
+/* Hover Animation */
+.user-card:hover {
+  transform: translateY(-12px) scale(1.03);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+}
+
+/* Info */
+.user-info h3 {
+  font-size: 1.3rem;
+  margin-bottom: 6px;
+}
+
+.user-info p {
+  font-size: 0.9rem;
+  color: #ff0000;
+}
+
+.age {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: #00e5ff;
+}
+
+/* Button */
+.update-btn {
+  display: inline-block;
+  margin-top: 18px;
+  text-decoration: none;
+  margin-top: 8px;
+  padding: 10px 18px;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #00e5ff, #1de9b6);
+  color: #000;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.update-btn:hover {
+  transform: translateX(6px);
+  box-shadow: 0 8px 20px rgba(0, 229, 255, 0.5);
+}
+
+/* Button Group */
+.btn-group {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.delete-btn {
+  padding: 10px 18px;
+  border-radius: 25px;
+  border: none;
+  margin-right: 900px;
+  cursor: pointer;
+  font-weight: 600;
+  background: linear-gradient(135deg, #ff5252, #ff1744);
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.delete-btn:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(255, 23, 68, 0.6);
+}
+
+
+/* Add Button Wrapper */
+.add-btn-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+/* Add Button */
+.add-btn {
+  padding: 12px 28px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 20px rgba(34, 197, 94, 0.4);
+}
+
+.add-btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 14px 30px rgba(34, 197, 94, 0.6);
+}
+
+
+
+/* Animations */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
